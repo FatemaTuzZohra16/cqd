@@ -5,5 +5,6 @@ body{
 }
 @theme {
    --font-Poppins: "poppins", sans-serif;
+   --color-primary: #0459E5;
 }
 
