@@ -12,6 +12,9 @@ import Model from './components/Model/Model'
 import Package from './components/Package/Package'
 import Core from './components/Core/Core'
 import Need from './components/Need/Need'
+import Advantage from './components/Advantage/Advantage'
+import Contract from './components/Contract/Contract'
+import Footer from './components/Footer/Footer'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -27,6 +30,9 @@ function App() {
       <Package />
       <Core />
       <Need />
+      <Advantage />
+      <Contract />
+      <Footer />
     </>
   )
 }
