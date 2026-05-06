@@ -21,8 +21,8 @@ const Footer = () => {
   return (
     <div className='bg-[#0F2A5C] pt-[80px] pb-[30px]'>
         <Container>
-            <div className='flex justify-between'>
-                <div className='max-w-[433px]'>
+            <div className='md:flex justify-between'>
+                <div className='max-w-[433px] mb-8 md:mb-0'>
                     <img src={logo} alt="" />
                     <p className='text-base leading-[150%] text-[#D6EEFF] mt-4'>At CQD, we stand by our commitment to deliver exceptional service without the constraints of contracts. Our professional, fully attired team and the steadfast belief that our performance is only as stellar as our most recent clean, assert our credentials as the optimal commercial cleaning ally for your enterprise.
 </p>
@@ -43,7 +43,7 @@ const Footer = () => {
                         </div>
                     </div>
                 </div>
-                <div className='max-w-[103px]'>
+                <div className='max-w-[103px] mb-8 md:mb-0'>
                     <h2 className='font-semibold text-[20px] leading-[130%] mb-6 text-white'>Quick Link</h2>
                     <p className='text-base leading-[150%] text-[#D6EEFF] mb-3'>Home</p>
                     <p className='text-base leading-[150%] text-[#D6EEFF] mb-3'>About us</p>
@@ -51,7 +51,7 @@ const Footer = () => {
                     <p className='text-base leading-[150%] text-[#D6EEFF] mb-3'>Blog</p>
                     <p className='text-base leading-[150%] text-[#D6EEFF]'>Contact</p>
                 </div>
-                <div className='max-w-[399px]'>
+                <div className='max-w-[399px] mb-8 md:mb-0'>
                     <h2 className='font-semibold text-[20px] leading-[130%] mb-6 text-white'>Commercial Cleaning Services</h2>
                     <p className='text-base leading-[150%] text-[#D6EEFF] mb-3'>CQC Cleaning Services</p>
                     <p className='text-base leading-[150%] text-[#D6EEFF] mb-3'>Industrial Sector & Factory Cleaning Services</p>

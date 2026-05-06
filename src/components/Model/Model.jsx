@@ -8,18 +8,18 @@ import { FaArrowRight } from "react-icons/fa6";
 
 const Model = () => {
     return (
-        <div className='bg-[linear-gradient(181deg,rgba(34,193,195,1)_-16%,rgba(219,241,255,1)_-64%)] pt-[120px] pb-[227px]'>
+        <div className='bg-[linear-gradient(181deg,rgba(34,193,195,1)_-16%,rgba(219,241,255,1)_-64%)] pt-[120px] pb-[100px] md:pb-[227px]'>
             <Container>
                 <div>
                     <h5 className='font-medium text-[18px] leading-[150%] text-[#0459E5]'>Why choose us
                     </h5>
-                    <h2 className='font-semibold text-[48px] leading-[130%] mt-4 mb-[48px] text-[#0F2A5C]'>Why Choose CQD’s <br />
+                    <h2 className='font-semibold text-[35px] md:text-[48px] leading-[130%] mt-4 mb-[48px] text-[#0F2A5C]'>Why Choose CQD’s <br />
                         Subscription-Sharing Model?
                     </h2>
                 </div>
                 <div>
-                    <div className='flex gap-[32px] mb-8'>
-                        <div className='flex gap-6 bg-white rounded-[24px] p-6 w-[50%]'>
+                    <div className='md:flex gap-[32px] mb-8'>
+                        <div className='flex gap-6 bg-white rounded-[24px] p-6 md:w-[50%] mb-6 md:mb-0'>
                             <img src={model1} alt="" />
                             <div>
                                 <h2 className='font-semibold text-[20px] leading-[150%] text-[#0F2A5C] mb-2'>Affordable</h2>
@@ -28,7 +28,7 @@ const Model = () => {
                                     cleaning services.</p>
                             </div>
                         </div>
-                        <div className='flex gap-6 bg-white rounded-[24px] p-6 w-[50%]'>
+                        <div className='flex gap-6 bg-white rounded-[24px] p-6 md:w-[50%] mb-6 md:mb-0'>
                             <img src={model2} alt="" />
                             <div>
                                 <h2 className='font-semibold text-[20px] leading-[150%] text-[#0F2A5C] mb-2'>Flexible</h2>
@@ -40,8 +40,8 @@ const Model = () => {
                             </div>
                         </div>
                     </div>
-                    <div className='flex gap-[32px]'>
-                        <div className='flex gap-6 bg-white rounded-[24px] p-6 w-[50%]'>
+                    <div className='md:flex gap-[32px]'>
+                        <div className='flex gap-6 bg-white rounded-[24px] p-6 md:w-[50%] mb-6 md:mb-0'>
                             <img src={model3} alt="" />
                             <div>
                                 <h2 className='font-semibold text-[20px] leading-[150%] text-[#0F2A5C] mb-2'>Efficient</h2>
@@ -52,7 +52,7 @@ const Model = () => {
                                 </p>
                             </div>
                         </div>
-                        <div className='flex gap-6 bg-white rounded-[24px] p-6 w-[50%]'>
+                        <div className='flex gap-6 bg-white rounded-[24px] p-6 md:w-[50%] mb-6 md:mb-0'>
                             <img src={model4} alt="" />
                             <div>
                                 <h2 className='font-semibold text-[20px] leading-[150%] text-[#0F2A5C] mb-2'>Quality</h2>

@@ -11,11 +11,11 @@ const Advantage = () => {
             <Container>
                 <div>
                     <h5 className='font-medium text-[18px] leading-[130%] text-[#02B71F]'>CQD Advantage </h5>
-                    <h2 className='font-semibold text-[48px] leading-[130%] text-[#0F2A5C] mt-4'>The CQD Advantage</h2>
+                    <h2 className='font-semibold text-[38px] md:text-[48px] leading-[130%] text-[#0F2A5C] mt-4'>The CQD Advantage</h2>
                 </div>
                 <div className='mt-[118px]'>
-                    <div className='flex gap-10 mb-[102px]'>
-                        <div className='w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px]'>
+                    <div className='md:flex gap-10 mb-[102px]'>
+                        <div className='md:w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px] mb-17 md:mb-0'>
                             <div className='absolute left-1/2 bottom-full -translate-x-1/2 translate-y-1/2'>
                                 <img src={advance1} alt="" />
                             </div>
@@ -26,7 +26,7 @@ const Advantage = () => {
                                 seeking high-quality
                                 cleaning services.</p>
                         </div>
-                        <div className='w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px]'>
+                        <div className='md:w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px]'>
                             <div className='absolute left-1/2 bottom-full -translate-x-1/2 translate-y-1/2'>
                                 <img src={advance2} alt="" />
                             </div>
@@ -41,8 +41,8 @@ const Advantage = () => {
                                 needs.</p>
                         </div>
                     </div>
-                    <div className='flex gap-10'>
-                        <div className='w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px]'>
+                    <div className='md:flex gap-10'>
+                        <div className='md:w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px] mb-17 md:mb-0'>
                             <div className='absolute left-1/2 bottom-full -translate-x-1/2 translate-y-1/2'>
                                 <img src={advance3} alt="" />
                             </div>
@@ -53,7 +53,7 @@ const Advantage = () => {
                                 for quick and efficient
                                 service coordination.</p>
                         </div>
-                        <div className='w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px]'>
+                        <div className='md:w-[50%] relative bg-white pt-[120px] px-6 pb-6 rounded-[12px]'>
                             <div className='absolute left-1/2 bottom-full -translate-x-1/2 translate-y-1/2'>
                                 <img src={advance4} alt="" />
                             </div>

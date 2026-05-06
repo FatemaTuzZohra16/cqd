@@ -27,16 +27,16 @@ cleaning experience.
         },
     ]
   return (
-     <div className='bg-[linear-gradient(181deg,rgba(34,193,195,1)_-16%,rgba(219,241,255,1)_-64%)] pt-[120px] pb-[227px]'>
+     <div className='bg-[linear-gradient(181deg,rgba(34,193,195,1)_-16%,rgba(219,241,255,1)_-64%)] pt-[120px] pb-[100px] md:pb-[227px]'>
         <Container>
             <div className='text-center'>
                 <h5 className='font-medium text-[18px] leading-[150%] text-[#0459E5]'>Suit Every Need </h5>
-                <h2 className='font-semibold text-[48px] leading-[130%] mt-4 mb-[48px] text-[#0F2A5C]'>Tailored Cleaning <br/>
+                <h2 className='font-semibold text-[38px] md:text-[48px] leading-[130%] mt-4 mb-[48px] text-[#0F2A5C]'>Tailored Cleaning <br/>
 Services to Suit Every Need
 </h2>
-            <div className='flex gap-8'>
+            <div className='block md:flex justify-center gap-8'>
                 {NeedData.map((item, index)=>(
-                    <div  key={index} className='p-3 rounded-[12px] bg-white'>
+                    <div  key={index} className='p-3 rounded-[12px] bg-white mb-6 md:mb-0'>
                         <img src={item.img} alt=""  className='mb-6'/>
                         <h2 className='font-semibold text-5 leading-[150%] text-[#0F2A5C] text-start border-t border-dashed border-[#C1C4CC] pt-6 pb-2'>{item.title}</h2>
                         <p className='text-base leading-[150%] text-start'>{item.para}</p>

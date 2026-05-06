@@ -29,13 +29,13 @@ const Commercial = () => {
     },
 ]
   return (
-    <div className='bg-[linear-gradient(181deg,rgba(34,193,195,1)_-16%,rgba(219,241,255,1)_-64%)] pt-[120px] pb-[227px]'>
+    <div className='bg-[linear-gradient(181deg,rgba(34,193,195,1)_-16%,rgba(219,241,255,1)_-64%)] pt-[120px] pb-[100px] md:pb-[227px]'>
         <Container>
             <div className='text-center'>
                 <h5 className='font-medium text-[18px] leading-[150%] text-[#0459E5]'>Introducing a New Way </h5>
-                <h2 className='font-semibold text-[48px] leading-[130%] mt-4 mb-[48px] text-[#0F2A5C]'>To Access Commercial <br/> Cleaning Services
+                <h2 className='font-semibold text-[38px] md:text-[48px] leading-[130%] mt-4 mb-[48px] text-[#0F2A5C]'>To Access Commercial <br/> Cleaning Services
 </h2>
-            <div className='flex gap-8'>
+            <div className='flex flex-wrap md:flex-row gap-5'>
                 {CommercialData.map((item, index)=>(
                     <div  key={index} className='p-3 rounded-[12px] bg-white'>
                         <img src={item.img} alt=""  className='mb-6'/>

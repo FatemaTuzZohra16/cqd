@@ -12,14 +12,14 @@ const Partner = () => {
   return (
     <div className='text-center py-[80px]'>
        <h1 className='font-semibold text-[28px] leading-[120%]'>Our trusted partner</h1>
-       <div className='flex justify-center items-center mt-10'>
-        <img src={img1} alt="" />
-        <img src={img2} alt="" />
-        <img src={img3} alt="" />
-        <img src={img4} alt="" />
-        <img src={img5} alt="" />
-        <img src={img6} alt="" />
-        <img src={img7} alt="" />
+       <div className='flex flex-wrap justify-center items-center mt-10'>
+        <img src={img1} alt=""  className='mb-6 md:mb-0'/>
+        <img src={img2} alt=""  className='mb-6 md:mb-0'/>
+        <img src={img3} alt=""  className='mb-6 md:mb-0'/>
+        <img src={img4} alt=""  className='mb-6 md:mb-0'/>
+        <img src={img5} alt=""  className='mb-6 md:mb-0'/>
+        <img src={img6} alt=""  className='mb-6 md:mb-0'/>
+        <img src={img7} alt=""  className='mb-6 md:mb-0'/>
         <img src={img8} alt="" />
        </div>
     </div>

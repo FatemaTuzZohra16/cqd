@@ -20,14 +20,14 @@ const Hero = () => {
  <div className="absolute inset-0 z-20">
    <Container>
     <div className='font-poppins text-white'>
-        <h1 className='font-semibold text-[56px] leading-[120%] pt-[130px] pb-6'>CQD's Interactive<br/>     Subscription Sharing <br/> Process</h1>
-         <p className='font-medium text-[24px] leading-[150%] mb-[48px]'>Revolutionizing the Commercial
+        <h1 className='font-semibold text-[50px] md:text-[56px] leading-[120%] pt-[130px] pb-6'>CQD's Interactive<br/>     Subscription Sharing <br/> Process</h1>
+         <p className='font-medium text-[18px] md:text-[24px] leading-[150%] mb-[48px]'>Revolutionizing the Commercial
               Cleaning Industry in 2025</p>
-       <div className='flex items-center gap-8'>
+       <div className='md:flex items-center gap-8'>
          <button className='font-poppins font-medium rounded-[99px] text-[18px] leading-[150%] text-white bg-[#02B71F] py-4 px-8 flex items-center gap-2'>Get Started
                     <FaArrowRight  className='text-white'/>
         </button>
-        <div className='flex gap-4'>
+        <div className='flex gap-4 mt-6 md:mt-0'>
           <div className='w-[59px] h-[59px] rounded-full bg-white flex justify-center items-center'>
             <TiMediaPlayOutline  className='text-black' size={28}/>
           </div>

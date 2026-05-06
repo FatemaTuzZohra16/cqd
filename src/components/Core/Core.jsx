@@ -36,16 +36,16 @@ const Core = () => {
         },
     ]
     return (
-        <div className='py-[120px] bg-[#F2FAFF]'>
+        <div className='py-[70px] md:py-[120px] bg-[#F2FAFF]'>
             <Container>
-                <div className='flex gap-[61px] items-center'>
-                    <div className='left w-[50%]'>
+                <div className='md:flex gap-[61px] items-center'>
+                    <div className='left md:w-[50%]'>
                         <h6 className='font-medium text-[#02B71F] text-[18px] leading-[150%]'>Privacy Core</h6>
-                        <h2 className='font-semibold text-[48px] leading-[130%] pt-4 pb-[48px] text-[#0F2A5C]'>A Seamless Experience
+                        <h2 className='font-semibold text-[38px] md:text-[48px] leading-[130%] pt-4 pb-[48px] text-[#0F2A5C]'>A Seamless Experience
                             with Privacy at Its Core</h2>
                         <div>
                             {CoreData.map((item) => (
-                                <div className='py-[17px] px-6 bg-[#EDF8FF] rounded-[12px] mb-4 flex'>
+                                <div className='py-[17px] px-6 bg-[#EDF8FF] rounded-[12px] mb-4 md:flex'>
                                     <div className='flex'>
                                         <img src={item.img} alt="" />
                                         <div className='pl-4'>
@@ -57,7 +57,7 @@ const Core = () => {
                             ))}
                         </div>
                     </div>
-                    <div className="right w-[50%]">
+                    <div className="right md:w-[50%]">
                         <img src={core} alt=""  />
                     </div>
                 </div>
